@@ -1,0 +1,8 @@
+{
+  "code": 0,
+  "description": "Success",
+  "parentInstanceId": 123456789,
+  "statusDepTransaction": "ESTADO_TRX",
+  "statusDescription": "",
+  "isRetry": false
+}

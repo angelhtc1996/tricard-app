@@ -1,0 +1,12 @@
+{
+  "code": 0,
+  "description": "Success",
+  "documentContent": {
+    "identificationNumber": null,
+    "documentType": "ANSEF",
+    "folio": "TRI15D85D832",
+    "clientId": null,
+    "date": "2020-10-24",
+    "content": "contentBase64"
+  }
+}

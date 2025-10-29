@@ -1,0 +1,64 @@
+{
+  "code": 0,
+  "description": "Success",
+  "bankingInformation": {
+    "accountTypes": [
+      {
+        "id": 3,
+        "name": "Cuenta Ahorro",
+        "active": true,
+        "itauCode": "10"
+      },
+      {
+        "id": 2,
+        "name": "Cuenta Corriente",
+        "active": true,
+        "itauCode": "20"
+      },
+      {
+        "id": 1,
+        "name": "Cuenta Vista / Cuenta Rut",
+        "active": true,
+        "itauCode": "40"
+      }
+    ],
+    "banks": [
+      {
+        "id": 8,
+        "name": "BANCO DEL ESTADO DE CHILE",
+        "active": true,
+        "sbifCode": "012"
+      },
+      {
+        "id": 29,
+        "name": "BANCO FALABELLA",
+        "active": true,
+        "sbifCode": "051"
+      },
+      {
+        "id": 14,
+        "name": "BANCO SANTANDER-SANTIAGO",
+        "active": true,
+        "sbifCode": "037"
+      },
+      {
+        "id": 7,
+        "name": "BANCO DE CREDITO E INVERSIONES",
+        "active": true,
+        "sbifCode": "016"
+      },
+      {
+        "id": 6,
+        "name": "BANCO DE CHILE",
+        "active": true,
+        "sbifCode": "001"
+      },
+      {
+        "id": 1,
+        "name": "SCOTIABANK",
+        "active": true,
+        "sbifCode": "014"
+      }
+    ]
+  }
+}

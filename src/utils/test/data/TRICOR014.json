@@ -1,0 +1,15 @@
+{
+  "code": 0,
+  "description": "Success",
+  "phoneItems": [
+    {
+      "typeCode": 1,
+      "number": "944674728",
+      "active": true,
+      "creationDate": "2022-06-24 13:40:43",
+      "comment": "MARCELA"
+    }
+  ],
+  "entityCode": null,
+  "productCode": null
+}

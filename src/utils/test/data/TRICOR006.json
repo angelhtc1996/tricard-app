@@ -1,0 +1,18 @@
+{
+  "code": 0,
+  "description": "SUCCESS",
+  "communes": [
+    {
+      "code": "1011",
+      "name": "Macul"
+    },
+    {
+      "code": "1012",
+      "name": "Las Condes"
+    },
+    {
+      "code": "1013",
+      "name": "Providencia"
+    }
+  ]
+}

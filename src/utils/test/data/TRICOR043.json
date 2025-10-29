@@ -1,0 +1,38 @@
+{
+  "code": 0,
+  "description": "Success",
+  "occupations": [
+    {
+      "code": "1",
+      "name": "ABOGADO"
+    },
+    {
+      "code": "2",
+      "name": "ACTOR"
+    },
+    {
+      "code": "3",
+      "name": "ACTUARIO"
+    },
+    {
+      "code": "4",
+      "name": "ACUPUNTURISTA"
+    },
+    {
+      "code": "5",
+      "name": "ADMINISTRATIVO"
+    },
+    {
+      "code": "6",
+      "name": "AGRONOMO"
+    },
+    {
+      "code": "7",
+      "name": "ANTROPOLOGO"
+    },
+    {
+      "code": "8",
+      "name": "ARQUITECTO"
+    }
+  ]
+}

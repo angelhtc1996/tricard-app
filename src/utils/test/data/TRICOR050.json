@@ -1,0 +1,34 @@
+{
+  "code": 0,
+  "description": "Success",
+  "countries": [
+    {
+      "code": "1",
+      "name": "Chile"
+    },
+    {
+      "code": "2",
+      "name": "Afganistán"
+    },
+    {
+      "code": "3",
+      "name": "Åland, Islas"
+    },
+    {
+      "code": "4",
+      "name": "Albania"
+    },
+    {
+      "code": "5",
+      "name": "Alemania"
+    },
+    {
+      "code": "7",
+      "name": "Andorra"
+    },
+    {
+      "code": "8",
+      "name": "Angola"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Mi Tricot Visa</string>
+    <string name="evergage_scheme">@string/ANDROIDSCHEME</string>
+</resources>

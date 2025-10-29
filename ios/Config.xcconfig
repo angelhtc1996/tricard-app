@@ -1,0 +1,11 @@
+//
+//  Config.xcconfig
+//  Tricard
+//
+//  Created by Esteban Fajardo on 23/12/22.
+//
+
+// Configuration settings file format documentation can be found at:
+// https://help.apple.com/xcode/#/dev745c5c974
+
+#include? "tmp.xcconfig"

@@ -1,0 +1,44 @@
+{
+  "code": 0,
+  "description": "Success",
+  "nonInvoicedMovementItems": [
+    {
+      "identificationNumber": "103446538",
+      "description": "INTERES POR MORA",
+      "movement": null,
+      "amount": 16917.0,
+      "date": "2020-10-10 23:59:59",
+      "planCode": null,
+      "type": "Débito",
+      "balance": null,
+      "deposits": null,
+      "charges": null
+    },
+    {
+      "identificationNumber": "103446538",
+      "description": "INTERES POR MORA",
+      "movement": null,
+      "amount": 17322.0,
+      "date": "2020-09-10 23:59:59",
+      "planCode": null,
+      "type": "Débito",
+      "balance": null,
+      "deposits": null,
+      "charges": null
+    },
+    {
+      "identificationNumber": "103446538",
+      "description": "INTERES POR MORA",
+      "movement": null,
+      "amount": 17322.0,
+      "date": "2020-08-10 23:59:59",
+      "planCode": null,
+      "type": "Débito",
+      "balance": null,
+      "deposits": null,
+      "charges": null
+    }
+  ],
+  "entityCode": 1,
+  "productCode": 1
+}

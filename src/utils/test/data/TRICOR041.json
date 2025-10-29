@@ -1,0 +1,22 @@
+{
+  "code": 0,
+  "description": "Success",
+  "commercialStatuses": [
+    {
+      "code": "1",
+      "name": "No informada"
+    },
+    {
+      "code": "2",
+      "name": "Empresario"
+    },
+    {
+      "code": "3",
+      "name": "Empleado dependiente"
+    },
+    {
+      "code": "4",
+      "name": "Otro"
+    }
+  ]
+}

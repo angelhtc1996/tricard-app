@@ -1,0 +1,36 @@
+{
+  "code": 0,
+  "description": "Success",
+  "addressItems": [
+    {
+      "regionCode": 13,
+      "regionName": null,
+      "communeCode": 42,
+      "communeName": null,
+      "street": "JULIO PRADO",
+      "number": "1170",
+      "apartment": "408",
+      "town": null,
+      "reference": "408",
+      "type": 0,
+      "valid": true,
+      "provinceCode": 6
+    },
+    {
+      "regionCode": 13,
+      "regionName": null,
+      "communeCode": 42,
+      "communeName": null,
+      "street": "JULIO PRADO",
+      "number": "1170",
+      "apartment": "408",
+      "town": null,
+      "reference": null,
+      "type": 0,
+      "valid": true,
+      "provinceCode": 6
+    }
+  ],
+  "entityCode": null,
+  "productCode": null
+}

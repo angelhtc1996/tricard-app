@@ -1,0 +1,30 @@
+{
+  "code": 0,
+  "description": "Success",
+  "activities": [
+    {
+      "code": "1",
+      "name": "ACTIVIDADES AGRICOLAS"
+    },
+    {
+      "code": "2",
+      "name": "AGENCIA DE ADUANAS"
+    },
+    {
+      "code": "3",
+      "name": "AGRICULTURA"
+    },
+    {
+      "code": "4",
+      "name": "ARMAMENTOS"
+    },
+    {
+      "code": "5",
+      "name": "ARTISTA"
+    },
+    {
+      "code": "6",
+      "name": "BANCOS"
+    }
+  ]
+}

@@ -1,0 +1,667 @@
+[
+  {
+    "name": "Angol",
+    "parent": "86",
+    "regiones": "Región de La Araucanía"
+  },
+  {
+    "name": "Antofagasta",
+    "parent": "77",
+    "regiones": "Región de Antofagasta"
+  },
+  {
+    "name": "Arica",
+    "parent": "75",
+    "regiones": "Región de Arica y Parinacota"
+  },
+  {
+    "name": "Buin",
+    "parent": "81",
+    "regiones": "Región Metropolitana de Santiago"
+  },
+  {
+    "name": "Calama",
+    "parent": "77",
+    "regiones": "Región de Antofagasta"
+  },
+  {
+    "name": "Ancud",
+    "parent": "88",
+    "regiones": "Región de Los Lagos"
+  },
+  {
+    "name": "Castro",
+    "parent": "88",
+    "regiones": "Región de Los Lagos"
+  },
+  {
+    "name": "Cauquenes",
+    "parent": "83",
+    "regiones": "Región del Maule"
+  },
+  {
+    "name": "Mall Plaza Oeste",
+    "parent": "81",
+    "regiones": "Región Metropolitana de Santiago"
+  },
+  {
+    "name": "Chillán",
+    "parent": "84",
+    "regiones": "Región del Ñuble"
+  },
+  {
+    "name": "Connect Chillán",
+    "parent": "84",
+    "regiones": "Región del Ñuble"
+  },
+  {
+    "name": "Colina",
+    "parent": "81",
+    "regiones": "Región Metropolitana de Santiago"
+  },
+  {
+    "name": "Concepción 2",
+    "parent": "85",
+    "regiones": "Región del Biobío"
+  },
+  {
+    "name": "Concepción Barros",
+    "parent": "85",
+    "regiones": "Región del Biobío"
+  },
+  {
+    "name": "Connect Constitución",
+    "parent": "83",
+    "regiones": "Región del Maule"
+  },
+  {
+    "name": "Copiapó",
+    "parent": "78",
+    "regiones": "Región de Atacama"
+  },
+  {
+    "name": "Coquimbo",
+    "parent": "79",
+    "regiones": "Región de Coquimbo"
+  },
+  {
+    "name": "Vivo Peñuelas",
+    "parent": "79",
+    "regiones": "Región de Coquimbo"
+  },
+  {
+    "name": "Coronel",
+    "parent": "85",
+    "regiones": "Región del Biobío"
+  },
+  {
+    "name": "Coyhaique",
+    "parent": "89",
+    "regiones": "Región de Aysén del General Carlos Ibáñez del Campo"
+  },
+  {
+    "name": "Curicó",
+    "parent": "83",
+    "regiones": "Región del Maule"
+  },
+  {
+    "name": "El Bosque",
+    "parent": "81",
+    "regiones": "Región Metropolitana de Santiago"
+  },
+  {
+    "name": "Illapel",
+    "parent": "79",
+    "regiones": "Región de Coquimbo"
+  },
+  {
+    "name": "Mall Independencia",
+    "parent": "81",
+    "regiones": "Región Metropolitana de Santiago"
+  },
+  {
+    "name": "Iquique",
+    "parent": "76",
+    "regiones": "Región de Tarapacá"
+  },
+  {
+    "name": "Nueva La Calera",
+    "parent": "80",
+    "regiones": "Región de Valparaíso"
+  },
+  {
+    "name": "Connect La Calera",
+    "parent": "80",
+    "regiones": "Región de Valparaíso"
+  },
+  {
+    "name": "Florida Center",
+    "parent": "81",
+    "regiones": "Región Metropolitana de Santiago"
+  },
+  {
+    "name": "Vivo la Florida",
+    "parent": "81",
+    "regiones": "Región Metropolitana de Santiago"
+  },
+  {
+    "name": "Plaza Vespucio",
+    "parent": "81",
+    "regiones": "Región Metropolitana de Santiago"
+  },
+  {
+    "name": "La Ligua",
+    "parent": "80",
+    "regiones": "Región de Valparaíso"
+  },
+  {
+    "name": "Connect La Ligua",
+    "parent": "80",
+    "regiones": "Región de Valparaíso"
+  },
+  {
+    "name": "La Serena",
+    "parent": "79",
+    "regiones": "Región de Coquimbo"
+  },
+  {
+    "name": "Mall La Serena",
+    "parent": "79",
+    "regiones": "Región de Coquimbo"
+  },
+  {
+    "name": "Serena Hotel",
+    "parent": "79",
+    "regiones": "Región de Coquimbo"
+  },
+  {
+    "name": "Connect La Serena",
+    "parent": "79",
+    "regiones": "Región de Coquimbo"
+  },
+  {
+    "name": "La Unión",
+    "parent": "87",
+    "regiones": "Región de Los Ríos"
+  },
+  {
+    "name": "Apumanque",
+    "parent": "81",
+    "regiones": "Región Metropolitana de Santiago"
+  },
+  {
+    "name": "Apumanque Anexo2",
+    "parent": "81",
+    "regiones": "Región Metropolitana de Santiago"
+  },
+  {
+    "name": "Los Dominicos",
+    "parent": "81",
+    "regiones": "Región Metropolitana de Santiago"
+  },
+  {
+    "name": "Linares",
+    "parent": "83",
+    "regiones": "Región del Maule"
+  },
+  {
+    "name": "Linares 2",
+    "parent": "83",
+    "regiones": "Región del Maule"
+  },
+  {
+    "name": "Los Andes",
+    "parent": "80",
+    "regiones": "Región de Valparaíso"
+  },
+  {
+    "name": "Connect Los Andes",
+    "parent": "80",
+    "regiones": "Región de Valparaíso"
+  },
+  {
+    "name": "Los Ángeles",
+    "parent": "85",
+    "regiones": "Región del Biobío"
+  },
+  {
+    "name": "Los Ángeles 2",
+    "parent": "85",
+    "regiones": "Región del Biobío"
+  },
+  {
+    "name": "Connect Los Angeles",
+    "parent": "85",
+    "regiones": "Región del Biobío"
+  },
+  {
+    "name": "Mall Quilín",
+    "parent": "81",
+    "regiones": "Región Metropolitana de Santiago"
+  },
+  {
+    "name": "Mall Maipú",
+    "parent": "81",
+    "regiones": "Región Metropolitana de Santiago"
+  },
+  {
+    "name": "Vivo Maipú",
+    "parent": "81",
+    "regiones": "Región Metropolitana de Santiago"
+  },
+  {
+    "name": "Melipilla",
+    "parent": "81",
+    "regiones": "Región Metropolitana de Santiago"
+  },
+  {
+    "name": "Irarrázaval",
+    "parent": "81",
+    "regiones": "Región Metropolitana de Santiago"
+  },
+  {
+    "name": "Osorno",
+    "parent": "88",
+    "regiones": "Región de Los Lagos"
+  },
+  {
+    "name": "Mall Ovalle",
+    "parent": "79",
+    "regiones": "Región de Coquimbo"
+  },
+  {
+    "name": "Ovalle",
+    "parent": "79",
+    "regiones": "Región de Coquimbo"
+  },
+  {
+    "name": "Ovalle 2",
+    "parent": "79",
+    "regiones": "Región de Coquimbo"
+  },
+  {
+    "name": "Connect Ovalle",
+    "parent": "79",
+    "regiones": "Región de Coquimbo"
+  },
+  {
+    "name": "Parral",
+    "parent": "83",
+    "regiones": "Región del Maule"
+  },
+  {
+    "name": "Connect Parral",
+    "parent": "83",
+    "regiones": "Región del Maule"
+  },
+  {
+    "name": "Peñaflor",
+    "parent": "81",
+    "regiones": "Región Metropolitana de Santiago"
+  },
+  {
+    "name": "Puente Alto",
+    "parent": "81",
+    "regiones": "Región Metropolitana de Santiago"
+  },
+  {
+    "name": "Mall Puerto Montt",
+    "parent": "88",
+    "regiones": "Región de Los Lagos"
+  },
+  {
+    "name": "Puerto Montt",
+    "parent": "88",
+    "regiones": "Región de Los Lagos"
+  },
+  {
+    "name": "Puerto Varas",
+    "parent": "88",
+    "regiones": "Región de Los Lagos"
+  },
+  {
+    "name": "Punta Arenas",
+    "parent": "90",
+    "regiones": "Región de Magallanes y la Antártica Chilena"
+  },
+  {
+    "name": "Punta Arenas 2",
+    "parent": "90",
+    "regiones": "Región de Magallanes y la Antártica Chilena"
+  },
+  {
+    "name": "Easton Center",
+    "parent": "81",
+    "regiones": "Región Metropolitana de Santiago"
+  },
+  {
+    "name": "Mall Quillota",
+    "parent": "80",
+    "regiones": "Región de Valparaíso"
+  },
+  {
+    "name": "Quillota",
+    "parent": "80",
+    "regiones": "Región de Valparaíso"
+  },
+  {
+    "name": "Connect Quillota",
+    "parent": "80",
+    "regiones": "Región de Valparaíso"
+  },
+  {
+    "name": "El Belloto",
+    "parent": "80",
+    "regiones": "Región de Valparaíso"
+  },
+  {
+    "name": "Quilpué",
+    "parent": "80",
+    "regiones": "Región de Valparaíso"
+  },
+  {
+    "name": "Mall Rancagua",
+    "parent": "82",
+    "regiones": "Región del Libertador General Bernardo O’Higgins"
+  },
+  {
+    "name": "Rancagua",
+    "parent": "82",
+    "regiones": "Región del Libertador General Bernardo O’Higgins"
+  },
+  {
+    "name": "Connect Rancagua",
+    "parent": "82",
+    "regiones": "Región del Libertador General Bernardo O’Higgins"
+  },
+  {
+    "name": "Patronato",
+    "parent": "81",
+    "regiones": "Región Metropolitana de Santiago"
+  },
+  {
+    "name": "Rengo",
+    "parent": "82",
+    "regiones": "Región del Libertador General Bernardo O’Higgins"
+  },
+  {
+    "name": "Connect Rengo",
+    "parent": "82",
+    "regiones": "Región del Libertador General Bernardo O’Higgins"
+  },
+  {
+    "name": "San Antonio",
+    "parent": "80",
+    "regiones": "Región de Valparaíso"
+  },
+  {
+    "name": "San Bernardo",
+    "parent": "81",
+    "regiones": "Región Metropolitana de Santiago"
+  },
+  {
+    "name": "San Carlos",
+    "parent": "84",
+    "regiones": "Región del Ñuble"
+  },
+  {
+    "name": "Connect San Carlos",
+    "parent": "84",
+    "regiones": "Región del Ñuble"
+  },
+  {
+    "name": "San Felipe",
+    "parent": "80",
+    "regiones": "Región de Valparaíso"
+  },
+  {
+    "name": "Connect San Felipe",
+    "parent": "80",
+    "regiones": "Región de Valparaíso"
+  },
+  {
+    "name": "San Fernando 2",
+    "parent": "82",
+    "regiones": "Región del Libertador General Bernardo O’Higgins"
+  },
+  {
+    "name": "Connect San Fernando",
+    "parent": "82",
+    "regiones": "Región del Libertador General Bernardo O’Higgins"
+  },
+  {
+    "name": "San Javier",
+    "parent": "83",
+    "regiones": "Región del Maule"
+  },
+  {
+    "name": "Gran Avenida",
+    "parent": "81",
+    "regiones": "Región Metropolitana de Santiago"
+  },
+  {
+    "name": "Intermodal Cisterna",
+    "parent": "81",
+    "regiones": "Región Metropolitana de Santiago"
+  },
+  {
+    "name": "Connect La Cisterna",
+    "parent": "81",
+    "regiones": "Región Metropolitana de Santiago"
+  },
+  {
+    "name": "Connect San Vicente",
+    "parent": "85",
+    "regiones": "Región del Biobío"
+  },
+  {
+    "name": "San Vicente",
+    "parent": "85",
+    "regiones": "Región del Biobío"
+  },
+  {
+    "name": "Santa Cruz",
+    "parent": "82",
+    "regiones": "Región del Libertador General Bernardo O’Higgins"
+  },
+  {
+    "name": "Connect Santa Cruz",
+    "parent": "82",
+    "regiones": "Región del Libertador General Bernardo O’Higgins"
+  },
+  {
+    "name": "Ahumada",
+    "parent": "81",
+    "regiones": "Región Metropolitana de Santiago"
+  },
+  {
+    "name": "Monjitas",
+    "parent": "81",
+    "regiones": "Región Metropolitana de Santiago"
+  },
+  {
+    "name": "Paseo Puente",
+    "parent": "81",
+    "regiones": "Región Metropolitana de Santiago"
+  },
+  {
+    "name": "Connect Galería Imperio",
+    "parent": "81",
+    "regiones": "Región Metropolitana de Santiago"
+  },
+  {
+    "name": "Torre Alameda",
+    "parent": "81",
+    "regiones": "Región Metropolitana de Santiago"
+  },
+  {
+    "name": "Connect Talagante",
+    "parent": "81",
+    "regiones": "Región Metropolitana de Santiago"
+  },
+  {
+    "name": "Talagante",
+    "parent": "81",
+    "regiones": "Región Metropolitana de Santiago"
+  },
+  {
+    "name": "Connect Talca",
+    "parent": "83",
+    "regiones": "Región del Maule"
+  },
+  {
+    "name": "Talca",
+    "parent": "83",
+    "regiones": "Región del Maule"
+  },
+  {
+    "name": "Talcahuano",
+    "parent": "85",
+    "regiones": "Región del Biobío"
+  },
+  {
+    "name": "Mall Vivo Temuco",
+    "parent": "86",
+    "regiones": "Región de La Araucanía"
+  },
+  {
+    "name": "Temuco",
+    "parent": "86",
+    "regiones": "Región de La Araucanía"
+  },
+  {
+    "name": "Temuco 2",
+    "parent": "86",
+    "regiones": "Región de La Araucanía"
+  },
+  {
+    "name": "Temuco 3",
+    "parent": "86",
+    "regiones": "Región de La Araucanía"
+  },
+  {
+    "name": "Tomé",
+    "parent": "85",
+    "regiones": "Región del Biobío"
+  },
+  {
+    "name": "Valdivia",
+    "parent": "87",
+    "regiones": "Región de Los Ríos"
+  },
+  {
+    "name": "Valdivia 2",
+    "parent": "87",
+    "regiones": "Región de Los Ríos"
+  },
+  {
+    "name": "Connect Vallenar",
+    "parent": "78",
+    "regiones": "Región de Atacama"
+  },
+  {
+    "name": "Vallenar 1",
+    "parent": "78",
+    "regiones": "Región de Atacama"
+  },
+  {
+    "name": "Vallenar 2",
+    "parent": "78",
+    "regiones": "Región de Atacama"
+  },
+  {
+    "name": "Mall Valparaíso",
+    "parent": "80",
+    "regiones": "Región de Valparaíso"
+  },
+  {
+    "name": "Connect Valparaíso",
+    "parent": "80",
+    "regiones": "Región de Valparaíso"
+  },
+  {
+    "name": "Connect Villa Alemana",
+    "parent": "80",
+    "regiones": "Región de Valparaíso"
+  },
+  {
+    "name": "Villa Alemana",
+    "parent": "80",
+    "regiones": "Región de Valparaíso"
+  },
+  {
+    "name": "Villarrica",
+    "parent": "86",
+    "regiones": "Región de La Araucanía"
+  },
+  {
+    "name": "Mall Viña del Mar",
+    "parent": "80",
+    "regiones": "Región de Valparaíso"
+  },
+  {
+    "name": "Outlet Viña del Mar",
+    "parent": "80",
+    "regiones": "Región de Valparaíso"
+  },
+  {
+    "name": "Viña del Mar",
+    "parent": "80",
+    "regiones": "Región de Valparaíso"
+  },
+  {
+    "name": "Viña 15 Norte",
+    "parent": "80",
+    "regiones": "Región de Valparaíso"
+  },
+  {
+    "name": "Antofagasta Neo Rentas",
+    "parent": "77",
+    "regiones": "Región de Antofagasta"
+  },
+  {
+    "name": "Antofagasta Neo Rentas",
+    "parent": null,
+    "regiones": null
+  },
+  {
+    "name": "Melipilla 2",
+    "parent": "81",
+    "regiones": "Región Metropolitana de Santiago"
+  },
+  {
+    "name": "Melipilla 2",
+    "parent": null,
+    "regiones": null
+  },
+  {
+    "name": "Mall Plaza Bio Bio",
+    "parent": "85",
+    "regiones": "Región del Biobío"
+  },
+  {
+    "name": "Mall Plaza Bio Bio",
+    "parent": null,
+    "regiones": null
+  },
+  {
+    "name": "Tricot Mall Iquique",
+    "parent": "76",
+    "regiones": "Región de Tarapacá"
+  },
+  {
+    "name": "Tricot Mall Iquique",
+    "parent": null,
+    "regiones": null
+  },
+  {
+    "name": "Mall Quilpue",
+    "parent": "80",
+    "regiones": "Región de Valparaíso"
+  },
+  {
+    "name": "Mall Quilpue",
+    "parent": null,
+    "regiones": null
+  }
+]

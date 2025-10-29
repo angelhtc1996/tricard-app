@@ -1,0 +1,11 @@
+{
+  "code": 0,
+  "description": "Success",
+  "insurances": {
+    "lifeInsuranceAvailable": false,
+    "creditLifeInsuranceAvailable": true,
+    "unemploymentInsuranceAvailable": false
+  },
+  "entityCode": 1,
+  "productCode": 1
+}

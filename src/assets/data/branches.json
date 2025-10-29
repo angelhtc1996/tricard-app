@@ -1,0 +1,740 @@
+[
+  {
+    "name": "ANGOL",
+    "address": "LAUTARO 421",
+    "commune": "ANGOL",
+    "latLng": "-37.79860650631058, -72.71109374529279"
+  },
+  {
+    "name": "ANTOFAGASTA",
+    "address": "PRAT 501",
+    "commune": "ANTOFAGASTA",
+    "latLng": "-23.64778779330496, -70.39714777713309"
+  },
+  {
+    "name": "ARICA",
+    "address": "21 DE MAYO 364",
+    "commune": "ARICA",
+    "latLng": "-18.478703074083725, -70.31848124558167"
+  },
+  {
+    "name": "BUIN",
+    "address": "JOSE MANUEL BALMACEDA 86",
+    "commune": "BUIN",
+    "latLng": "-33.7330752092107, -70.73685537402412"
+  },
+  {
+    "name": "CALAMA",
+    "address": "RAMIREZ 2001",
+    "commune": "CALAMA",
+    "latLng": "-22.46188247533502, -68.92576789881012"
+  },
+  {
+    "name": "ANCUD",
+    "address": "PUDETO 221",
+    "commune": "ANCUD",
+    "latLng": "-41.86813562959214, -73.8273043448955"
+  },
+  {
+    "name": "CASTRO",
+    "address": "SAN MARTIN 327",
+    "commune": "CASTRO",
+    "latLng": "-42.482419007693196, -73.76334594672159"
+  },
+  {
+    "name": "CAUQUENES",
+    "address": "VICTORIA 590",
+    "commune": "CAUQUENES",
+    "latLng": "-35.96729314536178, -72.31762064511331"
+  },
+  {
+    "name": "PLAZA OESTE",
+    "address": "AMERICO VESPUCIO 1501, LC 120",
+    "commune": "CERRILLOS",
+    "latLng": "-33.51705169174539, -70.7173741851154"
+  },
+  {
+    "name": "CHILLAN",
+    "address": "5 DE ABRIL 812",
+    "commune": "CHILLAN",
+    "latLng": "-36.6103171251569, -72.10265691625519"
+  },
+  {
+    "name": "CONNECT CHILLAN",
+    "address": "5 DE ABRIL 657",
+    "commune": "CHILLAN",
+    "latLng": "-36.608356358852866, -72.10159688926984"
+  },
+  {
+    "name": "COLINA",
+    "address": "AV. GENERAL SAN MARTIN 50",
+    "commune": "COLINA",
+    "latLng": "-33.205249786302645, -70.67699519479163"
+  },
+  {
+    "name": "CONCEPCION 2",
+    "address": "BARROS ARANA 761",
+    "commune": "CONCEPCION",
+    "latLng": "-36.82580267973697, -73.04923383159063"
+  },
+  {
+    "name": "CONCEPCION BARROS",
+    "address": "BARROS ARANA 1055",
+    "commune": "CONCEPCION",
+    "latLng": "-36.82422713983998, -73.04541480275495"
+  },
+  {
+    "name": "CONNECT CONSTITUCION",
+    "address": "VIAL 380 B",
+    "commune": "CONSTITUCION",
+    "latLng": "-35.332858516966304, -72.4104053893139"
+  },
+  {
+    "name": "COPIAPO",
+    "address": "LOS CARRERAS 501",
+    "commune": "COPIAPO",
+    "latLng": "-27.364599961099294, -70.33340167606458"
+  },
+  {
+    "name": "COQUIMBO",
+    "address": "ALDUNATE 1139",
+    "commune": "COQUIMBO",
+    "latLng": "-29.95421475466207, -71.33863707414125"
+  },
+  {
+    "name": "VIVO PEÑUELAS",
+    "address": "RUTA 5 NORTE, ESQUINA REG. ARICA",
+    "commune": "COQUIMBO",
+    "latLng": "-29.94879826483433, -71.28526160418421"
+  },
+  {
+    "name": "CORONEL",
+    "address": "AV.CARLOS PRAT 0901,LC 184",
+    "commune": "CORONEL",
+    "latLng": "-37.014288643327795, -73.15768631624096"
+  },
+  {
+    "name": "COYHAIQUE",
+    "address": "ARTURO PRAT 533",
+    "commune": "COYHAIQUE",
+    "latLng": "-45.57429689906483, -72.07241983125232"
+  },
+  {
+    "name": "CURICO",
+    "address": "YUNGAY 655",
+    "commune": "CURICO",
+    "latLng": "-34.984047494852405, -71.24040511631107"
+  },
+  {
+    "name": "EL BOSQUE",
+    "address": "GRAN AV.JM.CARRERA 10375 LC112",
+    "commune": "EL BOSQUE",
+    "latLng": "-33.553473730819185, -70.6770633811476"
+  },
+  {
+    "name": "ILLAPEL",
+    "address": "IGNACIO SILVA 298",
+    "commune": "ILLAPEL",
+    "latLng": "-31.630466670392675, -71.16523034525503"
+  },
+  {
+    "name": "MALL INDEPENDENCIA",
+    "address": "AV.INDEPENDENCIA 565",
+    "commune": "INDEPENDENCIA",
+    "latLng": "-33.423898289986916, -70.65352637326491"
+  },
+  {
+    "name": "IQUIQUE",
+    "address": "VIVAR 636",
+    "commune": "IQUIQUE",
+    "latLng": "-20.214307258332717, -70.14853263205515"
+  },
+  {
+    "name": "LA CALERA 2",
+    "address": "ALDUNATE 250",
+    "commune": "LA CALERA",
+    "latLng": "-32.787665387790284, -71.19085671638307"
+  },
+  {
+    "name": "CONNECT LA CALERA",
+    "address": "CARRERA 530 B",
+    "commune": "LA CALERA",
+    "latLng": "-32.78704624565648, -71.18883090289033"
+  },
+  {
+    "name": "FLORIDA CENTER",
+    "address": "AV.VIC. MACKENNA 6100 LC 3049",
+    "commune": "LA FLORIDA",
+    "latLng": "-33.511155071520804, -70.610250387524"
+  },
+  {
+    "name": "MALL VIVO LA FLORIDA",
+    "address": "AV.LA FLORIDA 8988 LC 1276",
+    "commune": "LA FLORIDA",
+    "latLng": "-33.53512999218619, -70.57331354519474"
+  },
+  {
+    "name": "PLAZA VESPUCIO",
+    "address": "AVDA.VICUÑA MACKENNA 7110",
+    "commune": "LA FLORIDA",
+    "latLng": "-33.518964902107584, -70.59723097118302"
+  },
+  {
+    "name": "LA LIGUA",
+    "address": "ORTIZ DE ROSAS 596",
+    "commune": "LA LIGUA",
+    "latLng": "-32.44875684482379, -71.23186381639383"
+  },
+  {
+    "name": "CONNECT LA LIGUA",
+    "address": "ORTIZ DE ROSAS 612 LOCAL 2",
+    "commune": "LA LIGUA",
+    "latLng": "-32.44891507326307, -71.2313065667972"
+  },
+  {
+    "name": "LA SERENA",
+    "address": "CIENFUEGOS 458",
+    "commune": "LA SERENA",
+    "latLng": "-29.90252087475864, -71.24697317414274"
+  },
+  {
+    "name": "MALL LA SERENA",
+    "address": "AV. BALMACEDA 2885, LC 193",
+    "commune": "LA SERENA",
+    "latLng": "-29.925279785062855, -71.25817157229179"
+  },
+  {
+    "name": "SERENA HOTEL",
+    "address": "CORDOVEZ 618",
+    "commune": "LA SERENA",
+    "latLng": "-29.902927670212204, -71.24843608763543"
+  },
+  {
+    "name": "CONNECT LA SERENA",
+    "address": "CORDOVEZ 622",
+    "commune": "LA SERENA",
+    "latLng": "-29.902877468595193, -71.24838571647129"
+  },
+  {
+    "name": "LA UNION",
+    "address": "MANUEL MONTT 308",
+    "commune": "LA UNION",
+    "latLng": "-40.294213348932544, -73.08214337379209"
+  },
+  {
+    "name": "APUMANQUE",
+    "address": "AV.MANQUEHUE SUR 31, LOCAL 149",
+    "commune": "LAS CONDES",
+    "latLng": "-33.410370657286705, -70.56803343170614"
+  },
+  {
+    "name": "APUMANQUE ANEXO2",
+    "address": "AV. MANQUEHUE SUR 31",
+    "commune": "LAS CONDES",
+    "latLng": "-33.410263186701776, -70.5679690586916"
+  },
+  {
+    "name": "LOS DOMINICOS",
+    "address": "PADRE HURTADO SUR 875, LC 112",
+    "commune": "LAS CONDES",
+    "latLng": "-33.41528568613785, -70.54023474519873"
+  },
+  {
+    "name": "LINARES",
+    "address": "INDEPENDENCIA 437",
+    "commune": "LINARES",
+    "latLng": "-35.846068059110344, -71.5969364469678"
+  },
+  {
+    "name": "LINARES 2",
+    "address": "INDEPENDENCIA 699",
+    "commune": "LINARES",
+    "latLng": "-35.84696754788567, -71.593019718132"
+  },
+  {
+    "name": "LOS ANDES",
+    "address": "ESMERALDA 231",
+    "commune": "LOS ANDES",
+    "latLng": "-32.83343691276198, -70.59651943172463"
+  },
+  {
+    "name": "CONNECT LOS ANDES",
+    "address": "OHIGGINS 270-C",
+    "commune": "LOS ANDES",
+    "latLng": "-32.83442119945036, -70.59737915130225"
+  },
+  {
+    "name": "LOS ANGELES",
+    "address": "COLON 357",
+    "commune": "LOS ANGELES",
+    "latLng": "-37.46947123615454, -72.35073756040353"
+  },
+  {
+    "name": "LOS ANGELES 2",
+    "address": "COLON 449 - 451",
+    "commune": "LOS ANGELES",
+    "latLng": "-37.468396188169116, -72.3505398450606"
+  },
+  {
+    "name": "CONNECT LOS ANGELES",
+    "address": "COLO COLO 501",
+    "commune": "LOS ANGELES",
+    "latLng": "-37.46896347412124, -72.3523263738963"
+  },
+  {
+    "name": "MALL QUILIN",
+    "address": "MAR TIRRENO 3349 LC 1105",
+    "commune": "MACUL",
+    "latLng": "-33.48759213127903, -70.57755652985328"
+  },
+  {
+    "name": "MAIPU 2",
+    "address": "PAJARITOS 1948 LOCAL 1",
+    "commune": "MAIPU",
+    "latLng": "-33.509462850539876, -70.75801210286717"
+  },
+  {
+    "name": "VIVO MAIPU",
+    "address": "LO ESPEJO 943, LC 1704",
+    "commune": "MAIPU",
+    "latLng": "-33.52209722823537, -70.7323870605383"
+  },
+  {
+    "name": "MELIPILLA",
+    "address": "SERRANO 395",
+    "commune": "MELIPILLA",
+    "latLng": "-33.6844589131112, -71.21349750286143"
+  },
+  {
+    "name": "IRARRAZAVAL",
+    "address": "AV. IRARRAZAVAL 2401, LC 11",
+    "commune": "ÑUÑOA",
+    "latLng": "-33.45432410809298, -70.60633227403312"
+  },
+  {
+    "name": "OSORNO",
+    "address": "ELEUTERIO RAMIREZ 968",
+    "commune": "OSORNO",
+    "latLng": "-40.573009293108605, -73.13378533145294"
+  },
+  {
+    "name": "MALL OVALLE",
+    "address": "BENAVENTE 1075, LOCAL 1510",
+    "commune": "OVALLE",
+    "latLng": "-30.59734370166248, -71.18594514528644"
+  },
+  {
+    "name": "OVALLE",
+    "address": "VICUNA MACKENNA 98",
+    "commune": "OVALLE",
+    "latLng": "-30.60227974935313, -71.19930921830087"
+  },
+  {
+    "name": "OVALLE 2",
+    "address": "AV.VICUNA MACKENNA 40",
+    "commune": "OVALLE",
+    "latLng": "-30.602162594395804, -71.1984855164505"
+  },
+  {
+    "name": "CONNECT OVALLE",
+    "address": "COQUIMBO 354 D",
+    "commune": "OVALLE",
+    "latLng": "-30.602598757120592, -71.19919443179359"
+  },
+  {
+    "name": "PARRAL",
+    "address": "ANIBAL PINTO 446",
+    "commune": "PARRAL",
+    "latLng": "-36.13953309851921, -71.82650567394306"
+  },
+  {
+    "name": "CONNECT PARRAL",
+    "address": "ANIBAL PINTO 507",
+    "commune": "PARRAL",
+    "latLng": "-36.13990448693586, -71.82545174402617"
+  },
+  {
+    "name": "PEÑAFLOR",
+    "address": "21 DE MAYO 4430",
+    "commune": "PEÑAFLOR",
+    "latLng": "-33.6086100025279, -70.90027380471425"
+  },
+  {
+    "name": "PUENTE ALTO",
+    "address": "CONCHA Y TORO 110",
+    "commune": "PUENTE ALTO",
+    "latLng": "-33.610706777600996, -70.57578524519234"
+  },
+  {
+    "name": "MALL PUERTO MONTT",
+    "address": "URMENETA 580 PISO 4",
+    "commune": "PUERTO MONTT",
+    "latLng": "-41.471600117321955, -72.94323323141833"
+  },
+  {
+    "name": "PUERTO MONTT",
+    "address": "AVENIDA VARAS 536",
+    "commune": "PUERTO MONTT",
+    "latLng": "-41.47217800771464, -72.94210596025403"
+  },
+  {
+    "name": "PUERTO VARAS",
+    "address": "SAN PEDRO 534",
+    "commune": "PUERTO VARAS",
+    "latLng": "-41.318068114817066, -72.98400984491697"
+  },
+  {
+    "name": "PUNTA ARENAS",
+    "address": "GOBERNADOR CARLOS BORIES 844",
+    "commune": "PUNTA ARENAS",
+    "latLng": "-53.16017839145492, -70.90687245974999"
+  },
+  {
+    "name": "PUNTA ARENAS2",
+    "address": "BORIES 884",
+    "commune": "PUNTA ARENAS",
+    "latLng": "-53.16066078733572, -70.90741687509302"
+  },
+  {
+    "name": "EASTON CENTER",
+    "address": "AV.FREI MONTALVA 9709 L3900 A",
+    "commune": "QUILICURA",
+    "latLng": "-33.33452983456428, -70.71274733725946"
+  },
+  {
+    "name": "MALL QUILLOTA",
+    "address": "AV. RAMON FREIRE N° 1687",
+    "commune": "QUILLOTA",
+    "latLng": "-32.900758132551765, -71.24717427405099"
+  },
+  {
+    "name": "QUILLOTA",
+    "address": "PRAT 125",
+    "commune": "QUILLOTA",
+    "latLng": "-32.87666613930984, -71.24442213357354"
+  },
+  {
+    "name": "CONNECT QUILLOTA",
+    "address": "PRAT 147-A",
+    "commune": "QUILLOTA",
+    "latLng": "-32.876690572599905, -71.24440323785646"
+  },
+  {
+    "name": "EL BELLOTO",
+    "address": "RAMON FREIRE 2414, LC 1075",
+    "commune": "QUILPUE",
+    "latLng": "-33.044918968153496, -71.42183906518592"
+  },
+  {
+    "name": "QUILPUE",
+    "address": "DIEGO PORTALES 822",
+    "commune": "QUILPUE",
+    "latLng": "-33.046757130992816, -71.44106412986744"
+  },
+  {
+    "name": "MALL RANCAGUA",
+    "address": "AV. EINSTEIN 287, LC 150",
+    "commune": "RANCAGUA",
+    "latLng": "-34.172475215204884, -70.7186592740097"
+  },
+  {
+    "name": "RANCAGUA",
+    "address": "INDEPENDENCIA 539",
+    "commune": "RANCAGUA",
+    "latLng": "-34.169567037316604, -70.74264680099523"
+  },
+  {
+    "name": "CONNECT RANCAGUA",
+    "address": "SAN MARTIN 425",
+    "commune": "RANCAGUA",
+    "latLng": "-34.169568883741185, -70.7465445181886"
+  },
+  {
+    "name": "PATRONATO",
+    "address": "PATRONATO 318",
+    "commune": "RECOLETA",
+    "latLng": "-33.429469002827524, -70.64445497588432"
+  },
+  {
+    "name": "RENGO",
+    "address": "PRAT 220",
+    "commune": "RENGO",
+    "latLng": "-34.40675494484619, -70.8598630028376"
+  },
+  {
+    "name": "CONNECT RENGO",
+    "address": "PRAT 211",
+    "commune": "RENGO",
+    "latLng": "-34.406945697003984, -70.85964848749462"
+  },
+  {
+    "name": "SAN ANTONIO",
+    "address": "CENTENARIO 233",
+    "commune": "SAN ANTONIO",
+    "latLng": "-33.57997389058851, -71.6098792470436"
+  },
+  {
+    "name": "SAN BERNARDO",
+    "address": "EYZAGUIRRE 609",
+    "commune": "SAN BERNARDO",
+    "latLng": "-33.57941155114926, -70.70079181820796"
+  },
+  {
+    "name": "SAN CARLOS",
+    "address": "AV. INDEPENDENCIA 699",
+    "commune": "SAN CARLOS",
+    "latLng": "-36.42433949147083, -71.9569355162617"
+  },
+  {
+    "name": "CONNECT SAN CARLOS",
+    "address": "SERRANO 436",
+    "commune": "SAN CARLOS",
+    "latLng": "-36.4268814948319, -71.96438179979565"
+  },
+  {
+    "name": "SAN FELIPE",
+    "address": "PRAT 93",
+    "commune": "SAN FELIPE",
+    "latLng": "-32.75043651465684, -70.7225916740558"
+  },
+  {
+    "name": "CONNECT SAN FELIPE",
+    "address": "PORTUS 266",
+    "commune": "SAN FELIPE",
+    "latLng": "-32.751749117315946, -70.72332033172722"
+  },
+  {
+    "name": "SAN FERNANDO 2",
+    "address": "AV.BERNARDO OHIGGINS 646",
+    "commune": "SAN FERNANDO",
+    "latLng": "-34.58718009694421, -70.98475370283167"
+  },
+  {
+    "name": "CONNECT SAN FERNADO",
+    "address": "AV O'HIGGINS 720",
+    "commune": "SAN FERNANDO",
+    "latLng": "-34.59503185337544, -70.98366193166711"
+  },
+  {
+    "name": "SAN JAVIER",
+    "address": "ARTURO PRAT 2370",
+    "commune": "SAN JAVIER",
+    "latLng": "-35.59522450452387, -71.7306787451261"
+  },
+  {
+    "name": "GRAN AVENIDA",
+    "address": "GRAN AVENIDA",
+    "commune": "SAN MIGUEL",
+    "latLng": "-33.5126537914168, -70.65653170625467"
+  },
+  {
+    "name": "INTERMODAL CISTERNA",
+    "address": "AMERICO VESPUCIO 75 LOCAL 33",
+    "commune": "SAN MIGUEL",
+    "latLng": "-33.53821352892413, -70.66350500286623"
+  },
+  {
+    "name": "CONNECT LA CISTERNA",
+    "address": "AV VESPUCIO 033 LC 11-B",
+    "commune": "SAN MIGUEL",
+    "latLng": "-33.537782497391376, -70.66351361635903"
+  },
+  {
+    "name": "CONNECT SAN VICENTE",
+    "address": "GENARO LISBOA 280",
+    "commune": "SAN VICENTE",
+    "latLng": "-34.43901016476546, -71.07940948934387"
+  },
+  {
+    "name": "SAN VICENTE",
+    "address": "GERMAN RIESCO 780",
+    "commune": "SAN VICENTE",
+    "latLng": "-34.43974225267182, -71.07665724516511"
+  },
+  {
+    "name": "SANTA CRUZ",
+    "address": "RAFAEL CASANOVA 283",
+    "commune": "SANTA CRUZ",
+    "latLng": "-34.64129071571035, -71.3683294758444"
+  },
+  {
+    "name": "CONNECT SANTA CRUZ",
+    "address": "RAFAEL CASANOVA 38D",
+    "commune": "SANTA CRUZ",
+    "latLng": "-34.64058170285439, -71.3663701605014"
+  },
+  {
+    "name": "AHUMADA",
+    "address": "AHUMADA 346",
+    "commune": "SANTIAGO",
+    "latLng": "-33.438959781140454, -70.65116456054086"
+  },
+  {
+    "name": "MONJITAS",
+    "address": "21 DE MAYO 505",
+    "commune": "SANTIAGO",
+    "latLng": "-33.43687767123695, -70.64981033170523"
+  },
+  {
+    "name": "PASEO PUENTE",
+    "address": "PASEO PUENTE 633",
+    "commune": "SANTIAGO",
+    "latLng": "-33.43563157530337, -70.65141001636229"
+  },
+  {
+    "name": "CONNECT GALERIA IMPERIO",
+    "address": "PJE AGUSTIN EDWARDS 1021 L.42",
+    "commune": "SANTIAGO",
+    "latLng": "-33.46976713847991, -70.66495131821145"
+  },
+  {
+    "name": "TORRE ALAMEDA",
+    "address": "ALAMEDA 781",
+    "commune": "SANTIAGO",
+    "latLng": "-33.44275259283583, -70.6473221317051"
+  },
+  {
+    "name": "CONNECT TALAGANTE",
+    "address": "O'HIGGINS 1063 LOCAL 10",
+    "commune": "TALAGANTE",
+    "latLng": "-33.66350813129433, -70.9280124672381"
+  },
+  {
+    "name": "TALAGANTE",
+    "address": "BERNARDO O HIGGINS 1038",
+    "commune": "TALAGANTE",
+    "latLng": "-33.663484460051606, -70.92802039710973"
+  },
+  {
+    "name": "CONNECT TALCA",
+    "address": "7 ORIENTE 1120",
+    "commune": "TALCA",
+    "latLng": "-35.42741717487658, -71.65714303163915"
+  },
+  {
+    "name": "TALCA",
+    "address": "1 SUR 1449",
+    "commune": "TALCA",
+    "latLng": "-35.427461993637706, -71.65617525862457"
+  },
+  {
+    "name": "TALCAHUANO",
+    "address": "AV.COLON 102",
+    "commune": "TALCAHUANO",
+    "latLng": "-36.711946273739905, -73.11514118926618"
+  },
+  {
+    "name": "MALL VIVO TEMUCO",
+    "address": "LAS QUILAS 1605, LC 1012",
+    "commune": "TEMUCO",
+    "latLng": "-38.75033863395602, -72.60490020268564"
+  },
+  {
+    "name": "TEMUCO",
+    "address": "BULNES 498",
+    "commune": "TEMUCO",
+    "latLng": "-38.73840488193776, -72.58910851802906"
+  },
+  {
+    "name": "TEMUCO 2",
+    "address": "MANUEL MONTT 628",
+    "commune": "TEMUCO",
+    "latLng": "-38.738021769393235, -72.5926582738503"
+  },
+  {
+    "name": "TEMUCO 3",
+    "address": "DIEGO PORTALES 946",
+    "commune": "TEMUCO",
+    "latLng": "-38.737565168216264, -72.58822401617877"
+  },
+  {
+    "name": "TOME",
+    "address": "MANUEL MONTT 1156",
+    "commune": "TOME",
+    "latLng": "-36.61822935495371, -72.95555132974759"
+  },
+  {
+    "name": "VALDIVIA",
+    "address": "PICARTE 464",
+    "commune": "VALDIVIA",
+    "latLng": "-39.81419259897652, -73.24310763148179"
+  },
+  {
+    "name": "VALDIVIA 2",
+    "address": "PICARTE 367",
+    "commune": "VALDIVIA",
+    "latLng": "-39.81440618154904, -73.24468688915321"
+  },
+  {
+    "name": "CONNECT VALLENAR",
+    "address": "PRAT 900",
+    "commune": "VALLENAR",
+    "latLng": "-28.57575620067905, -70.76001701650938"
+  },
+  {
+    "name": "VALLENAR 1",
+    "address": "ARTURO PRAT 1316",
+    "commune": "VALLENAR",
+    "latLng": "-28.577799561294576, -70.75686133185229"
+  },
+  {
+    "name": "VALLENAR 2",
+    "address": "ARTURO PRAT 1265",
+    "commune": "VALLENAR",
+    "latLng": "-28.577213160034226, -70.75704723185235"
+  },
+  {
+    "name": "MALL VALPARAISO",
+    "address": "AV.ARGENTINA 640, LC 201",
+    "commune": "VALPARAISO",
+    "latLng": "-33.04887711461088, -71.60380207589651"
+  },
+  {
+    "name": "CONNECT VALPARAISO",
+    "address": "ESMERALDA 1154, LOCAL 4",
+    "commune": "VALPARAISO",
+    "latLng": "-33.04253130870026, -71.62486126240404"
+  },
+  {
+    "name": "CONNECT VILLA ALEMANA",
+    "address": "AV. VALPARAISO 633",
+    "commune": "VILLA ALEMANA",
+    "latLng": "-33.044257112223974, -71.37333727219605"
+  },
+  {
+    "name": "VILLA ALEMANA",
+    "address": "AV. VALPARAISO 625",
+    "commune": "VILLA ALEMANA",
+    "latLng": "-33.044250405635765, -71.37324962986757"
+  },
+  {
+    "name": "VILLARRICA",
+    "address": "PEDRO DE VALDIVIA 845",
+    "commune": "VILLARRICA",
+    "latLng": "-39.283890802005025, -72.22685916033731"
+  },
+  {
+    "name": "MALL VIÑA DEL MAR",
+    "address": "AV. VALPARAISO 1070",
+    "commune": "VIÑA DEL MAR",
+    "latLng": "-33.0257991464123, -71.54746497404697"
+  },
+  {
+    "name": "OUTLET VIÑA DEL MAR",
+    "address": "CAMINO INTERNACIONAL 2440",
+    "commune": "VIÑA DEL MAR",
+    "latLng": "-32.985279791338876, -71.49911114521242"
+  },
+  {
+    "name": "VINA DEL MAR",
+    "address": "VALPARAISO 360",
+    "commune": "VIÑA DEL MAR",
+    "latLng": "-33.0240897800926, -71.55748541637547"
+  },
+  {
+    "name": "VIÑA 15 NORTE",
+    "address": "AV. LIBERTAD 1348 LC",
+    "commune": "VIÑA DEL MAR",
+    "latLng": "-33.00846335965556, -71.54837764521169"
+  }
+]

@@ -1,0 +1,46 @@
+{
+  "code": 0,
+  "description": "Success",
+  "origins": [
+    {
+      "code": "9",
+      "name": "Dependiente con Previred"
+    },
+    {
+      "code": "8",
+      "name": "Dependiente con Profesión"
+    },
+    {
+      "code": "7",
+      "name": "Difunto"
+    },
+    {
+      "code": "6",
+      "name": "FFAA"
+    },
+    {
+      "code": "5",
+      "name": "Independiente"
+    },
+    {
+      "code": "4",
+      "name": "Pensionado"
+    },
+    {
+      "code": "3",
+      "name": "PEP"
+    },
+    {
+      "code": "2",
+      "name": "Renta Familiar"
+    },
+    {
+      "code": "1",
+      "name": "Sin Información"
+    },
+    {
+      "code": "0",
+      "name": "Sin Información"
+    }
+  ]
+}

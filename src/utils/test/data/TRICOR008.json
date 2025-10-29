@@ -1,0 +1,22 @@
+{
+  "code": 0,
+  "description": "SUCCESS",
+  "productCode": 1,
+  "entityCode": 1,
+  "periodItems": [
+    {
+      "monthName": "ENERO",
+      "year": "2022",
+      "billingDate": "2022-03-01",
+      "calendarPeriod": "2022-03",
+      "documentUrl": "https://www.iconexchile.cl/Tricot/Consulta/ConsultaDocs.aspx?RutCliente=11199106&FV=20220301&Pass=87"
+    },
+    {
+      "monthName": "FEBRERO",
+      "year": "2022",
+      "billingDate": "2022-02-01",
+      "calendarPeriod": "2022-02",
+      "documentUrl": "https://www.iconexchile.cl/Tricot/Consulta/ConsultaDocs.aspx?RutCliente=11199106&FV=20220201&Pass=87"
+    }
+  ]
+}

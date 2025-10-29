@@ -1,0 +1,44 @@
+//TRICOR008
+export const CUSTOMER_GET_PERIODS = 'Tricard/customer/CUSTOMER_GET_PERIODS';
+
+//TRICOR009
+export const CUSTOMER_DOCUMENTS = 'Tricard/customer/CUSTOMER_DOCUMENTS';
+
+//TRICOR010
+export const CUSTOMER_DOCUMENT_DETAIL =
+  'Tricard/customer/CUSTOMER_DOCUMENT_DETAIL';
+
+//TRICOR011
+export const CUSTOMER_GET_PAYMENTS = 'Tricard/customer/CUSTOMER_GET_PAYMENTS';
+
+//TRICOR012
+export const CUSTOMER_GET_BALANCE = 'Tricard/customer/CUSTOMER_GET_BALANCE';
+
+//TRICOR014
+export const CUSTOMER_GET_PHONES = 'Tricard/customer/CUSTOMER_GET_PHONES';
+
+//TRICOR015
+export const CUSTOMER_GET_ADDRESS = 'Tricard/customer/CUSTOMER_GET_ADDRESS';
+
+//TRICOR016
+export const CUSTOMER_DATA = 'Tricard/customer/CUSTOMER_DATA';
+
+//TRICOR018
+export const CUSTOMER_GET_INVOICED_MOVEMENTS =
+  'Tricard/customer/CUSTOMER_GET_INVOICED_MOVEMENTS';
+
+//TRICOR019
+export const CUSTOMER_GET_NON_INVOICED_MOVEMENTS =
+  'Tricard/customer/CUSTOMER_GET_NON_INVOICED_MOVEMENTS';
+
+//TRICOR058
+export const USER_DOCUMENTS = 'Tricard/customer/USER_DOCUMENTS';
+
+//TRICOR059
+export const FOLIO_DOCUMENTS = 'Tricard/customer/FOLIO_DOCUMENTS';
+
+//TRICOR060
+export const EMAIL_DOCUMENT = 'Tricard/customer/EMAIL_DOCUMENT';
+
+//TRICOR068
+export const CUSTOMER_PRODUCTS = 'Tricard/customer/CUSTOMER_PRODUCTS';

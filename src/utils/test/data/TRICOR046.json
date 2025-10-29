@@ -1,0 +1,36 @@
+{
+  "code": 0,
+  "description": "Success",
+  "regions": [
+    {
+      "id": 1,
+      "name": "TARAPACÁ",
+      "description": "REGIÓN DE TARAPACÁ",
+      "ordinalNumber": "I"
+    },
+    {
+      "id": 2,
+      "name": "ANTOFAGASTA",
+      "description": "REGIÓN DE ANTOFAGASTA",
+      "ordinalNumber": "II"
+    },
+    {
+      "id": 3,
+      "name": "ATACAMA",
+      "description": "REGIÓN DE ATACAMA",
+      "ordinalNumber": "III"
+    },
+    {
+      "id": 4,
+      "name": "COQUIMBO",
+      "description": "REGIÓN DE COQUIMBO",
+      "ordinalNumber": "IV"
+    },
+    {
+      "id": 5,
+      "name": "VALPARAÍSO",
+      "description": "REGIÓN DE VALPARAÍSO",
+      "ordinalNumber": "V"
+    }
+  ]
+}

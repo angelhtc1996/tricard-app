@@ -1,0 +1,49 @@
+{
+  "code": 0,
+  "description": "Success",
+  "pageNumber": 1,
+  "pageSize": 50,
+  "totalPages": 0,
+  "totalRows": 0,
+  "documents": [
+    {
+      "folio": 1234,
+      "saleTypeCode": 3,
+      "saleTypeDescription": "",
+      "branchCode": 1,
+      "branchDescription": "TRICOR MONJITAS",
+      "cashDeskCode": 21,
+      "identificationNumber": "66271196",
+      "creditCardTypeCode": 54,
+      "creditCardTypeDescription": "",
+      "initialAmount": 57447,
+      "quotas": 4,
+      "graceMonths": 0,
+      "authorizationCode": 0,
+      "quotaAmount": 10114,
+      "dueDate": "2022-07-28",
+      "planCode": "G",
+      "totalAmount": 40455,
+      "transferStatusCode": 0,
+      "transferStatusDescription": "",
+      "transactionNumber": "00170242012010210322500000986",
+      "creationDate": "2021-01-02 13:31:05",
+      "processDate": "2021-01-02",
+      "withdrawalBranchCode": 17,
+      "creditNoteType": 0,
+      "discountAmount": 747,
+      "netAmount": 0,
+      "taxAmount": 0,
+      "statusCode": 1,
+      "statusDescription": "",
+      "cashierCode": 0,
+      "content": null,
+      "reference": {
+        "folio": 11655,
+        "saleTypeCode": 2,
+        "saleTypeDescription": "",
+        "cashDeskCode": 22
+      }
+    }
+  ]
+}

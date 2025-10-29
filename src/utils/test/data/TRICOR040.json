@@ -1,0 +1,26 @@
+{
+  "code": 0,
+  "description": "Success",
+  "maritalStatuses": [
+    {
+      "code": "0",
+      "name": "NO INFORMADO"
+    },
+    {
+      "code": "1",
+      "name": "SOLTERO/A"
+    },
+    {
+      "code": "2",
+      "name": "CASADO/A"
+    },
+    {
+      "code": "3",
+      "name": "VIUDO/A"
+    },
+    {
+      "code": "5",
+      "name": "DIVORCIADO/A"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "code": 0,
+  "description": "Success",
+  "paymentItems": [
+    {
+      "date": "2022-04-04 00:00:00",
+      "branchCode": 2,
+      "branchName": "TRICOT BUIN",
+      "invoiceNumber": 27695192,
+      "amount": 4000.0,
+      "settlementDate": null
+    },
+    {
+      "date": "2022-04-04 00:00:00",
+      "branchCode": 1,
+      "branchName": "TRICOT MONJITAS",
+      "invoiceNumber": 27695191,
+      "amount": 5000.0,
+      "settlementDate": null
+    },
+    {
+      "date": "2022-04-04 00:00:00",
+      "branchCode": 1,
+      "branchName": "TRICOT MONJITAS",
+      "invoiceNumber": 27695190,
+      "amount": 10000.0,
+      "settlementDate": null
+    },
+    {
+      "date": "2021-10-13 00:00:00",
+      "branchCode": 1,
+      "branchName": "TRICOT MONJITAS",
+      "invoiceNumber": 27694884,
+      "amount": 1500000.0,
+      "settlementDate": "2021-11-01 23:59:59"
+    }
+  ],
+  "entityCode": 1,
+  "productCode": 3
+}

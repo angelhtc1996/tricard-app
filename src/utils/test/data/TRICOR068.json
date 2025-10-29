@@ -1,0 +1,28 @@
+{
+  "code": 0,
+  "description": "Success",
+  "products": [
+    {
+      "brandCode": 1,
+      "brandDescription": "TRICOT VISA",
+      "productTypeCode": 1,
+      "productTypeDescription": "VISA NACIONAL",
+      "entityCode": 1,
+      "entityDescription": "TRICARD",
+      "accountNumber": "1084115",
+      "role": "TITULAR",
+      "cardHolder": "MARCELA TRUJILLO"
+    },
+    {
+      "brandCode": 1,
+      "brandDescription": "TRICOT VISA",
+      "productTypeCode": 3,
+      "productTypeDescription": "TARJETA PREPAGO",
+      "entityCode": 1,
+      "entityDescription": "TRICARD",
+      "accountNumber": "1192741",
+      "role": "TITULAR",
+      "cardHolder": "MARCELA TRUJILLO"
+    }
+  ]
+}

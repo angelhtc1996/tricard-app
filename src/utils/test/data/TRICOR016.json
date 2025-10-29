@@ -1,0 +1,127 @@
+{
+  "accountNumber": 1084115,
+  "additionalAccountNumber": 0,
+  "identificationNumber": "103446538",
+  "name": "MARCELA",
+  "firstLastname": "TRUJILLO",
+  "secondLastname": "PORTALES",
+  "email": "marcela@tricot.cl",
+  "branchCode": 3,
+  "branchName": "TRICOT TORRE ALAMEDA",
+  "accountStatusType": 13,
+  "accountStatusCode": 4,
+  "accountStatusName": "BLOQUEO MORA",
+  "maritalStatusCode": 2,
+  "maritalStatusName": "CASADO/A",
+  "genderCode": "F",
+  "genderName": null,
+  "dateOfBirth": "1967-05-20",
+  "landLinePhoneNumber": null,
+  "mobilePhoneNumber": "990854045",
+  "folio": "1",
+  "paymentDay": 25,
+  "entryDate": "2014-02-04",
+  "shippingCode": 0,
+  "shippingDescription": "SUCURSAL",
+  "creditCardStatusCode": 0,
+  "creditCardStatusDescription": "NORMAL",
+  "portfolioCode": 10,
+  "negativeAccount": false,
+  "refinancing": false,
+  "renegotiation": false,
+  "campaignCode": "00",
+  "productTypeCode": 1,
+  "agreementCode": "00",
+  "groupCode": 5,
+  "customerBPMMark": false,
+  "renegotiationBPMMark": false,
+  "foreign": null,
+  "fundOriginCode": 1,
+  "fundOriginDescription": "Sin Información",
+  "maskedCreditCardNumber": "XXXXXXXXXXXX3773",
+  "enterpriseName": "No Informada",
+  "commercialTypeCode": 1,
+  "commercialTypeDescription": "No informada",
+  "countryCode": 7,
+  "countryDescription": "Andorra",
+  "address": {
+    "regionCode": 13,
+    "regionName": "R. METROPOLITANA",
+    "communeCode": 42,
+    "communeName": "PROVIDENCIA",
+    "street": "JULIO PRADO",
+    "number": "1170",
+    "apartment": "408",
+    "town": null,
+    "reference": null
+  },
+  "productInformation": {
+    "rotativeRate": 2.73,
+    "rotativeEAC": 51.73,
+    "quotaRate": 2.73,
+    "quotaEAC": 43.21,
+    "withdrawalRate": 2.73,
+    "withdrawalEAC": 43.21
+  },
+  "financialInformation": {
+    "availableAmount": 0.0,
+    "totalAmount": 70000.0,
+    "associatedCommerceAvailableAmount": 0.0,
+    "associatedCommerceTotalAmount": 0.0,
+    "withdrawalAvailableAmount": 0.0,
+    "withdrawalTotalAmount": 0.0,
+    "internationalAvailableAmount": 0.0,
+    "internationalAvailableWithoutExceedingAmount": 0.0,
+    "internationalTotalAmount": 0.0,
+    "superWithdrawalAvailableAmount": 0.0,
+    "superWithdrawalTotalAmount": 0.0,
+    "webWithdrawalMaximumAmount": 0.0
+  },
+  "accountStatement": {
+    "amount": 0.0,
+    "minimalAmount": 0.0,
+    "daysInArrears": 2469,
+    "balance": 0.0,
+    "realBalance": 0.0,
+    "payments": 0.0,
+    "paymentDay": 25,
+    "paymentDayLimit": "2021-09-25",
+    "calendarPeriod": "2021-09-31",
+    "messageId": null,
+    "totalDebt": 1424995.0,
+    "monthlyFeeItems": [
+      {
+        "dueDate": "2021-10-25",
+        "amount": 0.0
+      },
+      {
+        "dueDate": "2021-11-25",
+        "amount": 0.0
+      },
+      {
+        "dueDate": "2021-12-26",
+        "amount": 0.0
+      }
+    ]
+  },
+  "debt": {
+    "amount": 142499.0,
+    "currentPeriodAmount": 0.0
+  },
+  "professionalInformation": {
+    "professionCode": 0,
+    "professionDescription": "NO DEFINIDO",
+    "occupationCode": 0,
+    "occupationDescription": "NO INFORMADA",
+    "activityCode": 0,
+    "activityDescription": "NO INFORMADO"
+  },
+  "monthlyFeeItems": [],
+  "commentItems": [
+    {
+      "text": "OPE: MANTENCION | EJE: 17783072 | SUC: 15 | FECHA: 17-10-2017 01:38:40",
+      "date": "2017-10-17 13:36:39",
+      "author": "17783072"
+    }
+  ]
+}

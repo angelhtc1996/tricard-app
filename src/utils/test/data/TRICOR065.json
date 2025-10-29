@@ -1,0 +1,11 @@
+{
+  "code": 0,
+  "description": "Success",
+  "email": "esteban@ionix.cl",
+  "isRetry": false,
+  "bankId": "13",
+  "accountTypeId": "2",
+  "accountNumber": "123456789",
+  "statusCodeWithdrawal": "DEPOSIT FAILED",
+  "statusDescription": ""
+}

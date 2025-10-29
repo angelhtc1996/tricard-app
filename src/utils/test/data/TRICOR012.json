@@ -1,0 +1,50 @@
+{
+  "code": 0,
+  "description": "Success",
+  "maskedCreditCardNumber": "XXXXXXXX3773",
+  "balance": {
+    "identificationNumber": "103446538",
+    "name": "MARCELA",
+    "firstLastname": "TRUJILLO",
+    "secondLastname": "PORTALES",
+    "accountStatement": {
+      "amount": 120000.0,
+      "minimalAmount": 55000.0,
+      "daysInArrears": 2297,
+      "balance": 55000.0,
+      "realBalance": 0.0,
+      "payments": 13000.0,
+      "paymentDay": 25,
+      "paymentDayLimit": "2021-09-25",
+      "calendarPeriod": "2021-09-31",
+      "messageId": null,
+      "totalDebt": 1438222.0,
+      "monthlyFeeItems": [
+        {
+          "dueDate": "2021-10-25",
+          "amount": 0.0
+        },
+        {
+          "dueDate": "2021-11-25",
+          "amount": 0.0
+        },
+        {
+          "dueDate": "2021-12-26",
+          "amount": 0.0
+        }
+      ]
+    }
+  },
+  "osbBalance": {
+    "tricotAmount": 0.0,
+    "withdrawalAmount": 0.0,
+    "commerceAmount": 0.0,
+    "creditLineAmount": 1.0,
+    "billedAmount": 1455918.0,
+    "minimumBilledAmount": 1456000.0,
+    "totalAmount": 1455918.0,
+    "dueDate": "2022-05-25"
+  },
+  "entityCode": null,
+  "productCode": null
+}

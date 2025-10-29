@@ -1,0 +1,17 @@
+{
+  "code": 0,
+  "description": "Success",
+  "amount": 1300000.0,
+  "name": "GONZALO POBLETE NAVARRO",
+  "identificationNumber": "66271196",
+  "withdrawalCustomers": [
+    {
+      "identificationNumber": "066271196",
+      "name": "GONZALO",
+      "firstLastname": "POBLETE",
+      "secondLastname": "POBLETE",
+      "additionalAccountNumber": 0
+    }
+  ],
+  "processId": "4d4c17f9-0671-4d0d-bbb9-3ac6c0a1abd9"
+}

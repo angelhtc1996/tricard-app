@@ -1,0 +1,15 @@
+//TRICOR079
+export const RENEGOTIATION_BEGINNING =
+  'Tricard/renegotiations/RENEGOTIATION_BEGINNING';
+
+//TRICOR080
+export const RENEGOTIATION_SIMULATION =
+  'Tricard/renegotiations/RENEGOTIATION_SIMULATION';
+
+//TRICOR081
+export const RENEGOTIATION_PAYMENT =
+  'Tricard/renegotiations/RENEGOTIATION_PAYMENT';
+
+//TRICOR82
+export const RENEGOTIATION_CONFIRMATION =
+  'Tricard/renegotiations/RENEGOTIATION_CONFIRMATION';

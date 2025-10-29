@@ -1,0 +1,14 @@
+{
+  "code": 0,
+  "description": "SUCCESS",
+  "entityCode": 1,
+  "productCode": 2,
+  "creditCard": {
+    "cardHolder": "MARCELA TRUJILLO",
+    "statusTypeCode": 35,
+    "statusTypeDescription": "",
+    "statusCode": 3,
+    "statusDescription": "EMBOZADA",
+    "encryptedData": "MIAGCSqGSIb3DQEHA6CAMIACAQIxggEwMIIBLAIBAoAUWwUA8cj6Bdcph9HPtFRinZS+SkwwDQYJKoZIhvcNAQEBBQA"
+  }
+}

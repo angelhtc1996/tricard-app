@@ -1,0 +1,38 @@
+{
+  "code": 0,
+  "description": "Success",
+  "professions": [
+    {
+      "code": "1",
+      "name": "ABOGADO"
+    },
+    {
+      "code": "2",
+      "name": "ADMINISTRATIVO"
+    },
+    {
+      "code": "3",
+      "name": "ANALISTA"
+    },
+    {
+      "code": "4",
+      "name": "ARQUITECTO"
+    },
+    {
+      "code": "5",
+      "name": "ASESORA DEL HOGAR"
+    },
+    {
+      "code": "6",
+      "name": "AUDITOR"
+    },
+    {
+      "code": "7",
+      "name": "COMERCIANTE"
+    },
+    {
+      "code": "8",
+      "name": "DENTISTA"
+    }
+  ]
+}

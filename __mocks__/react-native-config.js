@@ -1,0 +1,28 @@
+// __mocks__/react-native-config.js
+export default {
+  APIURL: 'https://mock-api.tricard.cl',
+  APIVERSION: '/mock_v1',
+  OAUTH2GRANTTYPE: 'mock_client_credentials',
+  OAUTH2CLIENTID: 'mock_clientid',
+  OAUTH2CLIENTSECRET: 'mock_secret',
+  WEBPAYURL: 'https://mock-webpay.tricard.cl',
+  SERVIPAGURL: 'https://mock-servipag.tricard.cl',
+  ECERTURL: 'https://mock-ecert.tricard.cl/pivot',
+  SENTRY: 'https://mock@1234.ingest.sentry.io/1234',
+  PRIVATEKEYDECRYPT:
+    '-----BEGIN RSA PRIVATE KEY-----\nLpmjuIjrYKdBux9xu+jwFqNYth76fjzV6bXTinQ5olIHbY+o5nplmu==\n-----END RSA PRIVATE KEY-----',
+  APPLICATIONID: 'mock-application-id',
+  ACCESSTOKEN: 'mock-access-token',
+  DATASET: 'mock-dataset',
+  ANDROIDSCHEME: 'mock-android-scheme',
+  IOSSCHEME: 'mock-ios-scheme',
+  GOOGLE_MAPS_API_KEY: 'mock-google-api-key',
+  SHA256KEY: 'mocksha256key',
+  CAPTCHADOMAIN: 'https://www.tricard.cl',
+  CAPTCHAKEY: 'mock-captcha',
+  SECRETKEY: 'mock-secret-key',
+  BIOMETRICUSERNAME: 'tricotbiometric',
+  BIOMETRICPASSWORD: 'mock-biometric-password',
+  BIOMETRICSERVICE: 'mock-biometric-service',
+  WPAPI: 'https://www.mock-tricard.cl/wp-json/v1',
+};

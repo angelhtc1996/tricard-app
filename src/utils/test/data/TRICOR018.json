@@ -1,0 +1,78 @@
+{
+  "code": 0,
+  "description": "Success",
+  "movementsSummary": {
+    "usedAmount": null,
+    "availableAmount": 1470000.0,
+    "totalAmount": null,
+    "withdrawalUsedAmount": null,
+    "withdrawalAvailableAmount": null,
+    "withdrawalTotalAmount": null,
+    "rotativeRate": 1.0,
+    "quotaRate": null,
+    "withdrawalRate": null,
+    "rotativeAPR": null,
+    "quotaAPR": null,
+    "withdrawalAPR": null,
+    "averageAPR": 100.0,
+    "billingPeriodFrom": "2022-03-02",
+    "billingPeriodTo": "2022-04-01",
+    "previousBillingPeriodFrom": null,
+    "previousBillingPeriodTo": null,
+    "paymentDayLimitDate": "2022-04-01",
+    "previousBillingPeriodInitialBalance": null,
+    "previousBillingPeriodFinalBalance": null,
+    "previousBillingPeriodBillingAmount": null,
+    "previousBillingPeriodAmountPaid": 0.0,
+    "totalBillingAmount": null,
+    "monetaryCost": -1470000.0,
+    "minimumPayment": 0.0,
+    "nextBillingPeriodFrom": "2022-04-02",
+    "nextBillingPeriodTo": "2022-05-01",
+    "collectionCosts": 0.0,
+    "arrearsAmount": 0.0,
+    "currentExpirationdate": "1969-12-31",
+    "nextPeriodItems": [
+      {
+        "dueDate": "2021-11-01",
+        "amount": 0.0
+      },
+      {
+        "dueDate": "2021-12-01",
+        "amount": 0.0
+      },
+      {
+        "dueDate": "2022-01-01",
+        "amount": 0.0
+      },
+      {
+        "dueDate": "2022-02-01",
+        "amount": 0.0
+      },
+      {
+        "dueDate": "2022-03-01",
+        "amount": 0.0
+      },
+      {
+        "dueDate": "2022-04-01",
+        "amount": 0.0
+      }
+    ]
+  },
+  "movementDetailItems": [
+    {
+      "origin": null,
+      "date": "2022-03-21 11:18:18",
+      "description": "NO INFORMADO - (01/01)",
+      "operationAmount": 30000.0,
+      "totalAmount": 30000.0,
+      "quotaNumber": "01/01",
+      "quotaAmount": 30000.0,
+      "lineType": 1,
+      "type": "Débito",
+      "balance": -1500000.0
+    }
+  ],
+  "entityCode": 1,
+  "productCode": 3
+}

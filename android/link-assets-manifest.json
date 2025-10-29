@@ -1,0 +1,21 @@
+{
+  "migIndex": 1,
+  "data": [
+    {
+      "path": "src/assets/fonts/Gotham-Black.otf",
+      "sha1": "bdc92f15b7b90d30f7cf7c1354f3ec7a143eeeab"
+    },
+    {
+      "path": "src/assets/fonts/Gotham-Bold.otf",
+      "sha1": "ee90538a74982d42c86a4644a241f435bf4ab1a7"
+    },
+    {
+      "path": "src/assets/fonts/Gotham-Book.otf",
+      "sha1": "ce21245001a58fd0e309fa0ffc6cc33a886ae7e7"
+    },
+    {
+      "path": "src/assets/fonts/Gotham-Medium.otf",
+      "sha1": "a034c6fd3cb7d2980110c7cf1f1bd92430c301b3"
+    }
+  ]
+}

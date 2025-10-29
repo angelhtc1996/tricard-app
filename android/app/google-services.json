@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "791813528757",
+    "project_id": "push-salesforce-11a30",
+    "storage_bucket": "push-salesforce-11a30.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:791813528757:android:853a0b4c1afb3f9b0af2fc",
+        "android_client_info": {
+          "package_name": "com.mivisatricot.teamquality"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "791813528757-8gj1rggrnbefmesv5u7mo9aghprn4k7q.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBh_-jWg33OgWSAyDxusEzBACzvKTvOyFE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "791813528757-8gj1rggrnbefmesv5u7mo9aghprn4k7q.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "791813528757-h5pjdmlgaibg87k1921ftan41p68kj65.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.mivisatricot.teamquality"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

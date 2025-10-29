@@ -1,0 +1,26 @@
+{
+  "code": 0,
+  "description": "Success",
+  "documentItems": [
+    {
+      "type": "SEGOHF",
+      "signatureDate": "2017-07-13",
+      "format": null,
+      "electronicCode": "TRID9B2F932",
+      "origin": "172.20.12.251",
+      "description": "ANEXO DE SEGUROS VISA",
+      "date": "2017-07-13",
+      "url": "http://fbe.agpc.cl/Compartidos/VerDocumentoFirmado.aspx?qVer=D9B2F932"
+    },
+    {
+      "type": "CONTVI",
+      "signatureDate": "2021-11-19",
+      "format": null,
+      "electronicCode": "103921",
+      "origin": "10.9.0.6",
+      "description": "OTRO",
+      "date": "2021-11-19",
+      "url": null
+    }
+  ]
+}

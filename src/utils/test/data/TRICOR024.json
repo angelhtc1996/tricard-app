@@ -1,0 +1,16 @@
+{
+  "code": 0,
+  "description": "Success",
+  "paymentMethods": [
+    {
+      "id": 1,
+      "name": "Cheque",
+      "active": false
+    },
+    {
+      "id": 2,
+      "name": "Abono en cuenta",
+      "active": true
+    }
+  ]
+}
